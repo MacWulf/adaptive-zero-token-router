@@ -199,6 +199,51 @@ Known limitation: this is not a semantic LLM classifier. It is a fast local rout
 
 Savings units are relative, not provider pricing. Use them to compare router configs, not to estimate a cloud bill.
 
+## Measured Results
+
+This repository currently includes a small synthetic smoke corpus. It is meant to prove installability and core behavior, not to claim broad benchmark coverage.
+
+Current public smoke corpus:
+
+| Metric | Result |
+| --- | ---: |
+| Cases | 6 |
+| Route accuracy | 100% |
+| Family accuracy | 100% |
+| Dangerous downroutes | 0 |
+| Upward routes | 0 |
+| Sideways mismatches | 0 |
+
+The original extraction source was also tested on a larger internal English/Hungarian routing corpus before this public package was created:
+
+| Metric | Result |
+| --- | ---: |
+| General eval cases | 108 |
+| General route accuracy | 100% |
+| General family accuracy | 100% |
+| Hungarian hard cases | 40 |
+| Hungarian hard route accuracy | 100% |
+| Hungarian hard family accuracy | 100% |
+| Dangerous downroutes | 0 |
+| Unsafe downgrades | 0 |
+
+Those internal cases were reviewed and generalized during extraction. They are not bundled here because public corpora must avoid private project context and user-specific transcripts.
+
+## Speed
+
+Routing is designed to be cheaper than asking another model which model to use.
+
+Measured runtime on a Windows development machine during extraction:
+
+| Measurement | Result |
+| --- | ---: |
+| Cold first decision | 128.36 ms |
+| Warm average decision | 0.68 ms |
+| Warm median decision | 0.43 ms |
+| Warm p95 decision | 0.68 ms |
+
+These numbers measure local routing only. They do not include LLM inference, network latency, tool execution, or app UI work.
+
 ## Privacy
 
 The package does not include private training data. Example prompts are synthetic and generic.
