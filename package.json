@@ -7,11 +7,11 @@
   "author": "",
   "repository": {
     "type": "git",
-    "url": "https://github.com/OWNER/adaptive-zero-token-router.git"
+    "url": "https://github.com/MacWulf/adaptive-zero-token-router.git"
   },
-  "homepage": "https://github.com/OWNER/adaptive-zero-token-router#readme",
+  "homepage": "https://github.com/MacWulf/adaptive-zero-token-router#readme",
   "bugs": {
-    "url": "https://github.com/OWNER/adaptive-zero-token-router/issues"
+    "url": "https://github.com/MacWulf/adaptive-zero-token-router/issues"
   },
   "keywords": [
     "llm",
