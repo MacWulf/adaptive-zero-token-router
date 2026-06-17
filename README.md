@@ -213,6 +213,7 @@ Current public smoke corpus:
 | Dangerous downroutes | 0 |
 | Upward routes | 0 |
 | Sideways mismatches | 0 |
+| Relative savings | 43.8% |
 
 The original extraction source was also tested on a larger internal English/Hungarian routing corpus before this public package was created:
 
@@ -226,8 +227,27 @@ The original extraction source was also tested on a larger internal English/Hung
 | Hungarian hard family accuracy | 100% |
 | Dangerous downroutes | 0 |
 | Unsafe downgrades | 0 |
+| Relative savings, general corpus | 46.3% |
+| Relative savings, Hungarian cases | 46.7% |
+| Relative savings, English cases | 45.8% |
+| Relative savings, mixed-language cases | 45.8% |
+| Relative savings, Hungarian hard corpus | 47.5% |
 
 Those internal cases were reviewed and generalized during extraction. They are not bundled here because public corpora must avoid private project context and user-specific transcripts.
+
+## Expected Savings
+
+For traffic similar to the evaluated corpora, expect roughly **40-50% relative model-cost reduction** compared with sending every turn to a strongest-model baseline.
+
+This is not a provider price guarantee. Actual bill savings depend on:
+
+- which model each app maps to `chat-small`, `planning`, `agentic-tooling`, `code-edit`, `code-refactor`, and `debugging`
+- traffic mix
+- prompt and completion token sizes
+- whether high-risk tasks intentionally route upward
+- whether the adaptive profile is enabled or deterministic-only mode is used
+
+The router itself adds no LLM call, so its routing cost is CPU time only.
 
 ## Speed
 
