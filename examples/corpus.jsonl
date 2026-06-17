@@ -1,0 +1,6 @@
+{"id":"chat-negation-en","prompt":"Reply exactly OK. Do not create, edit, delete, or move files.","expectedRoute":"chat","expectedFamily":"chat-small"}
+{"id":"coding-positive-after-negation-en","prompt":"Do not explain, fix the bug.","expectedRoute":"coding","expectedFamily":"debugging"}
+{"id":"tooling-en","prompt":"Check the logs and summarize the failing command.","expectedRoute":"tooling","expectedFamily":"agentic-tooling"}
+{"id":"planning-en","prompt":"Plan the rollout, no implementation yet.","expectedRoute":"chat","expectedFamily":"planning"}
+{"id":"chat-negation-hu","prompt":"Ne irj kodot, csak valaszolj roviden.","expectedRoute":"chat","expectedFamily":"chat-small"}
+{"id":"coding-positive-after-negation-hu","prompt":"Ne magyarazd tul, javitsd ki a hibat.","expectedRoute":"coding","expectedFamily":"debugging"}
